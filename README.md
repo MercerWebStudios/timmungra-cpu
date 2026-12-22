@@ -1,7 +1,6 @@
 # Mercer Web Studios
 
-Independent studio building fast-turnaround websites, automation and desktop tools,
-with a fleet of AI agents doing a lot of the heavy lifting.
+Building intelligent AI agents, automation systems, custom software, and innovative digital solutions for the future.
 
 ## Open source
 
